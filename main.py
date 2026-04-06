@@ -1,0 +1,16 @@
+import pygame
+from time import sleep
+pygame.init()
+window = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
+pygame.mixer.init()
+pygame.mixer.music.load('scary (1).mp3')
+pygame.mixer.music.play()
+sleep(3)
+pygame.mixer.init()
+pygame.mixer.music.load('scary (2).mp3')
+pygame.mixer.music.play()
+sleep(3)
+image = pygame.image.load('scary (1).jpeg')
+window.blit(image, (0, 0))
+pygame.display.update()
+sleep(3)
